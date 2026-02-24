@@ -1,0 +1,25 @@
+{
+  "name": "balance-script",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Balance Script with onchain scanner and provided-data modes",
+  "license": "UNLICENSED",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/cli/index.js",
+    "dev": "ts-node src/cli/index.ts"
+  },
+  "dependencies": {
+    "cli-progress": "^3.12.0",
+    "ethers": "^6.13.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.12.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.3"
+  }
+}
